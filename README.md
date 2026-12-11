@@ -1,4 +1,4 @@
-### Gabriel Costa de Sousa
+### Gabriel Sousa
 **Analista de Dados & BI | Ciência de Dados (UFMG) | Finanças, ESG & Processos**
 
 Bacharel em Administração pela UFDPar, Técnico em Administração pelo IFMA e especializando em Ciência de Dados com ênfase em Estatística pela Universidade Federal de Minas Gerais (UFMG).
