@@ -5,4 +5,4 @@ Bacharel em Administração pela UFDPar, Técnico em Administração pelo IFMA e
 
 - **Stack Analítica:** SQL (PostgreSQL / MySQL), Python (Pandas, NumPy, Matplotlib, linearmodels), R, Power BI (Power Query, DAX, Star Schema) e Excel Avançado.
 - **Áreas de Interesse:** Análise de Dados, Business Intelligence (BI), Inteligência de Mercado, Modelagem Financeira e ESG.
-- **Contato:** [LinkedIn](https://www.linkedin.com/in/gabrielcdes) | `gabrielcdes@outlook.com`
+- **Contato:** [gabrielcdes@outlook.com](mailto:gabrielcdes@outlook.com)
